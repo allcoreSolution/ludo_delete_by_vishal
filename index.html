@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Account & Data Deletion Policy for Ludo Supreme Pro (com.allcore.ludo) published by AllCoreSolution (ACS)." />
+  <title>Account &amp; Data Deletion — Ludo Supreme Pro (AllCoreSolution)</title>
+  <style>
+    :root {
+      --navy-deep: #0B1633;
+      --navy-mid: #142552;
+      --gold: #F5B82E;
+      --gold-light: #FFE07D;
+      --gold-dark: #9A6600;
+      --danger-bg: #FFF5F5;
+      --danger-border: #F5C2C0;
+      --danger-text: #991B1B;
+      --ok-bg: #F0FDF4;
+      --ok-border: #BBF7D0;
+      --ok-text: #166534;
+      --surface: #FFFFFF;
+      --surface-soft: #F8FAFF;
+      --border: #E4EAF5;
+      --text-primary: #111A34;
+      --text-secondary: #434E68;
+      --text-muted: #6C7791;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      color: var(--text-primary);
+      background: #F2F5FB;
+      line-height: 1.66;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero-banner {
+      background: linear-gradient(155deg, var(--navy-deep) 0%, var(--navy-mid) 65%, #1E356E 100%);
+      color: #FFFFFF;
+      padding: 40px 18px 88px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-banner::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -48px;
+      height: 84px;
+      background: #F2F5FB;
+      border-radius: 50% 50% 0 0;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 184, 46, 0.16);
+      border: 1px solid rgba(255, 224, 125, 0.45);
+      color: var(--gold-light);
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+
+    .hero-banner h1 {
+      margin: 0 0 10px;
+      font-size: 31px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    .hero-banner p {
+      margin: 0 auto;
+      max-width: 660px;
+      color: #D2DCF2;
+      font-size: 15.5px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: -56px auto 0;
+      padding: 0 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 36px 34px;
+      box-shadow: 0 16px 42px rgba(11, 22, 51, 0.08);
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 24px;
+    }
+
+    .meta-chip {
+      display: inline-block;
+      background: #EEF3FC;
+      color: var(--navy-mid);
+      border: 1px solid #D9E4F7;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .meta-chip.gold {
+      background: #FFF6DC;
+      border-color: #F4DC94;
+      color: #7D5300;
+    }
+
+    .warning-box {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 0 0 26px;
+      color: var(--danger-text);
+      font-size: 14.8px;
+    }
+
+    .warning-box strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 15px;
+    }
+
+    h2 {
+      margin: 30px 0 12px;
+      font-size: 19.5px;
+      color: var(--navy-deep);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--navy-mid), var(--navy-deep));
+      color: var(--gold-light);
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+      font-size: 15.2px;
+    }
+
+    ul, ol {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .request-panel {
+      background: linear-gradient(135deg, #FFFDF5 0%, #FFF7DC 100%);
+      border: 1px solid #F3DC96;
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin: 14px 0 24px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-deep);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid #DFC98A;
+      background: #FFFFFF;
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--text-primary);
+      outline: none;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--navy-mid);
+      box-shadow: 0 0 0 3px rgba(20, 37, 82, 0.12);
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 6px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 14px;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: linear-gradient(135deg, #B91C1C 0%, #991B1B 100%);
+      box-shadow: 0 8px 20px rgba(153, 27, 27, 0.24);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.06);
+    }
+
+    .helper-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      background: #FFFFFF;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      color: var(--navy-deep);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tag-delete {
+      display: inline-block;
+      background: var(--danger-bg);
+      color: var(--danger-text);
+      border: 1px solid var(--danger-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tag-retain {
+      display: inline-block;
+      background: #FFF6DC;
+      color: #7D5300;
+      border: 1px solid #F4DC94;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tag-local {
+      display: inline-block;
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      border: 1px solid var(--ok-border);
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .contact-card {
+      margin-top: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 22px;
+    }
+
+    .contact-card p {
+      margin-bottom: 6px;
+      font-size: 14.8px;
+    }
+
+    .contact-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: #1A47A6;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      background: #EEF2FA;
+      color: var(--navy-deep);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13.5px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 26px;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 640px) {
+      .hero-banner {
+        padding: 32px 14px 76px;
+      }
+      .hero-banner h1 {
+        font-size: 24px;
+      }
+      .card {
+        padding: 24px 18px;
+        border-radius: 22px;
+      }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="brand-badge">Ludo Supreme Pro &bull; AllCoreSolution (ACS)</div>
+    <h1>Account &amp; Data Deletion Policy</h1>
+    <p>
+      How to permanently delete your <strong>Ludo Supreme Pro</strong> (<code>com.allcore.ludo</code>)
+      account and associated personal data, in compliance with Google Play User Data policies.
+    </p>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <div class="meta-row">
+        <span class="meta-chip gold">App: Ludo Supreme Pro</span>
+        <span class="meta-chip">Package: com.allcore.ludo</span>
+        <span class="meta-chip">Developer: AllCoreSolution (ACS)</span>
+        <span class="meta-chip">Last Updated: December 22, 2026</span>
+      </div>
+
+      <div class="warning-box" role="note">
+        <strong>Important Notice Before Deleting Your Account</strong>
+        Account deletion is permanent and irreversible. Once processed, your player profile, match statistics,
+        private room history, and any remaining in-game coin/wallet balance cannot be recovered.
+      </div>
+
+      <h2><span class="num">1</span> How to Request Account &amp; Data Deletion</h2>
+      <p>
+        You can submit an official deletion request at any time without needing to install or open the app.
+        Use the quick email helper below or send an email directly to
+        <a href="mailto:allcoresolution@gmail.com">allcoresolution@gmail.com</a>.
+      </p>
+
+      <section class="request-panel" aria-label="Account Deletion Request Helper">
+        <form id="deletionForm">
+          <div class="form-grid">
+            <div class="field">
+              <label for="userEmail">Registered Google Email *</label>
+              <input id="userEmail" name="userEmail" type="email" required placeholder="yourname@gmail.com" />
+            </div>
+            <div class="field">
+              <label for="displayName">In-Game Display Name *</label>
+              <input id="displayName" name="displayName" type="text" required placeholder="Your Ludo profile name" />
+            </div>
+            <div class="field full">
+              <label for="requestType">Deletion Scope</label>
+              <select id="requestType" name="requestType">
+                <option value="Full Account & Data Deletion (Permanent)">Full Account &amp; Data Deletion (Permanent)</option>
+                <option value="Partial Data Deletion (Profile / Match History Only)">Partial Data Deletion (Profile / Match History Only)</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="notes">Additional Details (Optional)</label>
+              <textarea id="notes" name="notes" rows="2" placeholder="Optional reason or additional verification notes..."></textarea>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="btn-primary">Open Pre-Filled Deletion Email</button>
+            <p class="helper-note">Opens your email client to send directly to <strong>allcoresolution@gmail.com</strong>. This page stores no form data.</p>
+          </div>
+        </form>
+      </section>
+
+      <h3>Manual Email Steps</h3>
+      <ol>
+        <li>Open your email app from the <strong>Google email address</strong> linked to your Ludo Supreme Pro account.</li>
+        <li>Send an email to <a href="mailto:allcoresolution@gmail.com">allcoresolution@gmail.com</a>.</li>
+        <li>Set the subject line to: <strong>Account &amp; Data Deletion Request - Ludo Supreme Pro</strong>.</li>
+        <li>Include your <strong>registered email address</strong>, <strong>in-game display name</strong>, and whether you want full account deletion or partial data deletion.</li>
+        <li>After verifying ownership of the account, we permanently complete the deletion within <strong>7 business days</strong> and send a confirmation email.</li>
+      </ol>
+
+      <h2><span class="num">2</span> Data Deleted vs. Data Retained</h2>
+      <p>
+        Below is the complete breakdown of how each category of data in <strong>Ludo Supreme Pro</strong>
+        (<code>com.allcore.ludo</code>) is handled when your account deletion request is processed:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Action</th>
+              <th>Timeline &amp; Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Authentication &amp; Profile</strong><br />Firebase Auth UID, Google Sign-In link, Display Name, Email Address, Profile Photo URL</td>
+              <td><span class="tag-delete">Permanently Deleted</span></td>
+              <td>Erased from Firebase Authentication and backend player database within <strong>7 business days</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Gameplay &amp; Room Data</strong><br />Match history, wins/losses, stats, active private rooms, and in-game coin balance</td>
+              <td><span class="tag-delete">Permanently Deleted</span></td>
+              <td>Erased permanently within <strong>7 business days</strong>. Unused in-game coins and rankings are forfeited and cannot be restored.</td>
+            </tr>
+            <tr>
+              <td><strong>Local Device Preferences</strong><br />Sound, music, and local app cache</td>
+              <td><span class="tag-local">Removed Locally</span></td>
+              <td>Deleted immediately when you clear app storage in Android Settings or uninstall <strong>Ludo Supreme Pro</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Payment Compliance References</strong><br />Razorpay Order ID, payment timestamp, verification status, amount (no card/UPI PIN stored)</td>
+              <td><span class="tag-retain">Temporarily Retained</span></td>
+              <td>Minimal transaction references may be retained securely in restricted, non-public audit logs strictly as required by Indian tax, accounting, or anti-fraud regulations, and are never used for marketing.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2><span class="num">3</span> Partial Data Deletion Option</h2>
+      <p>
+        If you wish to keep your account active but remove specific gameplay statistics or update/remove optional
+        profile fields, select <em>Partial Data Deletion</em> in the form above or specify the exact fields in
+        your email to <a href="mailto:allcoresolution@gmail.com">allcoresolution@gmail.com</a>.
+      </p>
+
+      <h2><span class="num">4</span> Related Policy &amp; Contact Information</h2>
+      <div class="contact-card">
+        <p><strong>App Name:</strong> Ludo Supreme Pro</p>
+        <p><strong>Package ID:</strong> <code>com.allcore.ludo</code></p>
+        <p><strong>Publisher / Developer:</strong> AllCoreSolution (ACS)</p>
+        <p><strong>Deletion &amp; Privacy Email:</strong> <a href="mailto:allcoresolution@gmail.com">allcoresolution@gmail.com</a></p>
+        <p><strong>Full Privacy Policy:</strong> <a href="https://allcoresolution.github.io/ludo_privacy_policy_by_vishal/" target="_blank" rel="noopener noreferrer">allcoresolution.github.io/ludo_privacy_policy_by_vishal/</a></p>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 AllCoreSolution (ACS) &bull; Ludo Supreme Pro
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('deletionForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      var email = document.getElementById('userEmail').value.trim();
+      var name = document.getElementById('displayName').value.trim();
+      var scope = document.getElementById('requestType').value;
+      var notes = document.getElementById('notes').value.trim();
+
+      var subject = 'Account & Data Deletion Request - Ludo Supreme Pro';
+      var bodyLines = [
+        'Hello AllCoreSolution Support,',
+        '',
+        'I would like to request deletion for my Ludo Supreme Pro (com.allcore.ludo) account.',
+        '',
+        'Deletion Scope: ' + scope,
+        'Registered Google Email: ' + email,
+        'In-Game Display Name: ' + name
+      ];
+      if (notes) {
+        bodyLines.push('Additional Notes: ' + notes);
+      }
+      bodyLines.push('', 'I understand that permanent account deletion cannot be undone.');
+
+      var mailtoUrl =
+        'mailto:allcoresolution@gmail.com?subject=' +
+        encodeURIComponent(subject) +
+        '&body=' +
+        encodeURIComponent(bodyLines.join('\n'));
+      window.location.href = mailtoUrl;
+    });
+  </script>
+</body>
+</html>
